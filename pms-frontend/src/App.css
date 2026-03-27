@@ -1,0 +1,41 @@
+/* Mobile Navigation Styles */
+@media (max-width: 968px) {
+  /* Show hamburger button */
+  nav button:nth-child(2) {
+    display: block !important;
+  }
+  
+  /* Hide desktop menu by default */
+  nav > div:nth-child(3) {
+    position: absolute !important;
+    top: 70px !important;
+    left: 0 !important;
+    right: 0 !important;
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%) !important;
+    flex-direction: column !important;
+    padding: 1rem !important;
+    display: none !important;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3) !important;
+    z-index: 999 !important;
+    gap: 0.25rem !important;
+  }
+  
+  /* Show menu when open class is added */
+  nav > div:nth-child(3).open {
+    display: flex !important;
+  }
+  
+  /* Style mobile menu links */
+  nav > div:nth-child(3) a {
+    padding: 0.75rem 1rem !important;
+    width: 100%;
+    text-align: left;
+  }
+}
+
+@media (min-width: 969px) {
+  /* Hide hamburger on desktop */
+  nav button:nth-child(2) {
+    display: none !important;
+  }
+}
